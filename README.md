@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🍎 Teacher Portal Full-Stack Dashboard
 
 Welcome to the newly updated, professional-grade Teacher Portal. This project has been modernized with a **React.js** frontend, a **Spring Boot** backend, and a **MySQL** database.
@@ -49,3 +50,7 @@ Welcome to the newly updated, professional-grade Teacher Portal. This project ha
 - **Modern Icons**: Polished look using Lucide-React.
 
 *Enjoy your professional Teacher Portal!*
+=======
+# Teacher_AdminPortal
+Admin side web application for teacher
+>>>>>>> 46115eb126774cbd12532a0a46df3465a0d11125
