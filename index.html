@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Teacher Portal dashboard for educators to manage profiles, workshops, and credits.">
+    <title>Teacher Portal | Modern Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <header>
+            <div class="logo-container">
+                <img src="./images/STEMlogo.png" alt="STEM logo">
+                <h1>Teacher Portal</h1>
+            </div>
+            <nav style="display: flex; gap: 1.5rem; align-items: center;">
+                <a href="#" style="color: white; text-decoration: none;"><i data-lucide="home"></i></a>
+                <a href="#" style="color: white; text-decoration: none;"><i data-lucide="bell"></i></a>
+                <a href="#" style="color: white; text-decoration: none;"><i data-lucide="user-circle"></i></a>
+            </nav>
+        </header>
+
+        <main class="container">
+            <!-- Featured Banner Section -->
+            <section class="featured-banner">
+                <h2 style="font-size: 2.2rem; margin-bottom: 0.5rem; color: #fff;">Empowering Educators Every Day</h2>
+                <p>Stay updated with the latest in pedagogy, technology, and curriculum innovation.</p>
+            </section>
+
+            <!-- Profile Sidebar Section -->
+            <section class="card profile-card">
+                <div class="section-title">
+                    <i data-lucide="user"></i> profile overview
+                </div>
+                <img class="profile-photo" src="./images/Teacher photo.jpg" alt="Profile of Jane Doe">
+                <h2 class="teacher-name">Jane Doe</h2>
+                <div class="teacher-info">
+                   <p>Math Teacher at <strong>ABC High School</strong></p>
+                   <p>Teaching Since 2012 (12 Years Exp.)</p>
+                </div>
+
+                <div style="width: 100%; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1rem; margin-top: 1rem;">
+                    <h5 style="color: var(--primary); text-transform: uppercase;">CTLE Credits</h5>
+                    <div class="credits-badge">20 Total Credits</div>
+                    <div style="margin-top: 1rem;">
+                        <a href="#" style="color: var(--primary); font-size: 0.9rem; font-weight: 600;">Upload New Credits</a>
+                    </div>
+                </div>
+
+                <a href="#" class="btn-edit">Edit Profile</a>
+            </section>
+
+            <!-- Dashboard Main Content Section -->
+            <div class="dashboard-main">
+                <section class="card workshop-card">
+                    <div class="section-title">
+                        <i data-lucide="calendar"></i> upcoming workshops
+                    </div>
+                    <div class="workshop-list">
+                        <div class="workshop-item">
+                            <img src="./images/upcoming workshop.jpg" alt="German Workshop">
+                            <div class="workshop-item-text">
+                                <h5>German School Teacher Workshop</h5>
+                                <p>Topics: Geometry, Algebra, Trigonometry.</p>
+                            </div>
+                        </div>
+                        <div class="workshop-item">
+                            <img src="./images/upcoming workshop.jpg" alt="Italy Workshop">
+                            <div class="workshop-item-text">
+                                <h5>Italy School Teacher Workshop</h5>
+                                <p>Topics: Psychology, Biology, Zoology.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="text-align: right; margin-top: 1.5rem;">
+                        <a href="#" style="color: var(--primary); font-size: 0.85rem; font-weight: 600; text-decoration: none;">View All Workshops &rarr;</a>
+                    </div>
+                </section>
+
+                <section class="card messages-card">
+                    <div class="section-title">
+                        <i data-lucide="message-square"></i> Messages
+                    </div>
+                    <div class="message-list">
+                        <div class="message-item">
+                            <div class="from">Workshop Coordinator</div>
+                            <div class="content">Feedback for Algebra Strategies due tomorrow.</div>
+                        </div>
+                        <div class="message-item">
+                            <div class="from">Admin Office</div>
+                            <div class="content">The new curriculum resources have been uploaded to your drive.</div>
+                        </div>
+                    </div>
+                    <div style="text-align: right; margin-top: 1.5rem;">
+                        <a href="#" style="color: var(--primary); font-size: 0.85rem; font-weight: 600; text-decoration: none;">View All Messages &rarr;</a>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Lower Sections: News, History and Video -->
+            <div class="news-history-section">
+                <section class="card news-card">
+                    <div class="section-title">
+                        <i data-lucide="newspaper"></i> Newsfeed
+                    </div>
+                    <ul>
+                        <li>AI in Education Workshop Announced</li>
+                        <li>Job Opening: STEM Teacher at XYZ Scheme</li>
+                        <li>New Science Standards published for 2024</li>
+                    </ul>
+                </section>
+
+                <section class="card history-card">
+                    <div class="section-title">
+                        <i data-lucide="history"></i> Workshop History
+                    </div>
+                    <ul class="history">
+                        <li>Algorithm Strategies - Jan 15, 2024</li>
+                        <li>Geometry Techniques - Feb 10, 2024</li>
+                        <li>Algebra Strategies - Jan 15, 2024</li>
+                        <li>Geometry Techniques - Feb 10, 2024</li>
+                    </ul>
+                    <div style="text-align: center; margin-top: 1rem;">
+                        <a href="#" style="color: var(--primary); font-size: 0.8rem; font-weight: 600; text-decoration: none;">FULL HISTORY</a>
+                    </div>
+                </section>
+
+                <section class="card video-card">
+                    <iframe src="https://www.youtube.com/embed/x489Lb0_QeI?si=uwdDtntxmm4yMWHJ"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <p>&copy; 2024 STEMteachersNYC. All rights reserved.</p>
+            <div style="display: flex; gap: 1.5rem;">
+                <a href="#" style="color: white; text-decoration: none; opacity: 0.7; font-size: 0.9rem;">Privacy Policy</a>
+                <a href="#" style="color: white; text-decoration: none; opacity: 0.7; font-size: 0.9rem;">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Init Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
